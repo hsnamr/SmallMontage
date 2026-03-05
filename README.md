@@ -57,5 +57,4 @@ Clips are placed sequentially on each track; use in/out and timeline position in
 - **UI**: `SMMainWindow` (toolbar, scroll view), `SMTimelineView` (tracks, clips, ruler, playhead).
 
 ## License
-
-Same as the SmallStep project; MLT is LGPL/GPL.
+GNU Affero General Public License v3.0; MLT is LGPL/GPL.
